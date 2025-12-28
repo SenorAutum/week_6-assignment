@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Interactive Assignment</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Interactive Web Page</h1>
+        <button id="theme-toggle">🌙 Switch to Dark Mode</button>
+    </header>
+
+    <main>
+        <section class="interactive-section">
+            <h2>Frequently Asked Questions</h2>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <button class="faq-question">What is JavaScript?</button>
+                    <div class="faq-answer">
+                        <p>JavaScript is a programming language used to make web pages interactive.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">How do I use this page?</button>
+                    <div class="faq-answer">
+                        <p>Click the buttons to interact! Try the dark mode toggle above or fill out the form below.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">Is this assignment difficult?</button>
+                    <div class="faq-answer">
+                        <p>Not if you break it down into small steps like we did here!</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="form-section">
+            <h2>Sign Up</h2>
+            <form id="signup-form" novalidate>
+                <div class="form-group">
+                    <label for="username">Username:</label>
+                    <input type="text" id="username" name="username">
+                    <small class="error-msg" id="username-error"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email">
+                    <small class="error-msg" id="email-error"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" name="password">
+                    <small class="error-msg" id="password-error"></small>
+                </div>
+
+                <button type="submit">Register</button>
+                <p id="success-msg"></p>
+            </form>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
